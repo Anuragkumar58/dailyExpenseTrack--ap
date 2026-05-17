@@ -1,0 +1,26 @@
+{
+  "name": "mern-expense-tracker-main",
+  "version": "1.0.0",
+  "description": "\"# MERN-Expense-Tracker\"",
+  "main": "index.js",
+
+  "scripts": {
+  "client": "cd frontend && npm run start",
+  "server": "cd backend && npm run dev",
+  "dev": "concurrently \"npm run server\" \"npm run client\""
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anuragkumar58/dailyExpensesTracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Anuragkumar58/dailyExpensesTracker/issues"
+  },
+  "homepage": "https://github.com/Anuragkumar58/dailyExpensesTracker#readme",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
